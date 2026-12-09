@@ -41,16 +41,16 @@
     "linux_deb": {
       "filename": "Kallio-Notes-Linux-x86_64.deb",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.deb",
-      "sizeBytes": 0,
-      "sha256": null,
-      "available": false
+      "sizeBytes": 13809838,
+      "sha256": "a28125820ee4e88431a3149838af99efaf2d1df1b639f0a36473b4cec858a64a",
+      "available": true
     },
     "linux_appimage": {
       "filename": "Kallio-Notes-Linux-x86_64.AppImage",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.AppImage",
-      "sizeBytes": 0,
-      "sha256": null,
-      "available": false
+      "sizeBytes": 18541048,
+      "sha256": "6ab86c2374c1b61f812bd49c0802f86c746bc43b9e44454141a19e53ab6a6639",
+      "available": true
     }
   }
 }
