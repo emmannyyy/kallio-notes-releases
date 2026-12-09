@@ -1,0 +1,56 @@
+{
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "publishedAt": "2026-12-09T14:51:43.528Z",
+  "notes": [
+    "First public preview release of Kallio Notes",
+    "Native macOS app (.dmg drag-to-Applications installer) with .kallio and .xopp support, PDF annotation, layers, and automatic update checks",
+    "Windows, Linux, Android, and iPadOS installers follow on this same release channel"
+  ],
+  "webUrl": "https://app.kallio.studyszn.com",
+  "siteUrl": "https://kallio.studyszn.com",
+  "platforms": {
+    "macos": {
+      "filename": "Kallio-Notes-macOS.dmg",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
+      "sizeBytes": 9597955,
+      "sha256": "0ab8dfea37c44c37626bb8e3fb89fcc698ef4a3fa3a7e3096d11622b52640956",
+      "available": true
+    },
+    "windows_x64": {
+      "filename": "Kallio-Notes-Setup-x64.exe",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
+    },
+    "windows_arm64": {
+      "filename": "Kallio-Notes-Setup-arm64.exe",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-arm64.exe",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
+    },
+    "android": {
+      "filename": "Kallio-Notes-Android.apk",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Android.apk",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
+    },
+    "linux_deb": {
+      "filename": "Kallio-Notes-Linux-x86_64.deb",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.deb",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
+    },
+    "linux_appimage": {
+      "filename": "Kallio-Notes-Linux-x86_64.AppImage",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.AppImage",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
+    }
+  }
+}
