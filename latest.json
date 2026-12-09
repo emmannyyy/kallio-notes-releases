@@ -20,9 +20,9 @@
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 0,
-      "sha256": null,
-      "available": false
+      "sizeBytes": 67631450,
+      "sha256": "948ad6f36ae7f51bc1b316963ca0b3d723c6b1c51cae6510fe1579560aef7213",
+      "available": true
     },
     "windows_arm64": {
       "filename": "Kallio-Notes-Setup-arm64.exe",
