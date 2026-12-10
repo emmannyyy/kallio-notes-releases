@@ -3,9 +3,9 @@
   "tag": "v0.1.0",
   "publishedAt": "2026-12-09T14:51:43.528Z",
   "notes": [
-    "First public preview release of Kallio Notes",
-    "Native macOS app (.dmg drag-to-Applications installer) with .kallio and .xopp support, PDF annotation, layers, and automatic update checks",
-    "Windows, Linux, Android, and iPadOS installers follow on this same release channel"
+    "Native macOS, Windows, Linux, and Chromebook (.deb) installers plus live web app",
+    "iCloud Drive default sync on Apple, optional Google Drive (drive.file-only) sync, and trig wave shapes (+sin, -sin, +cos, -cos)",
+    "Refreshed macOS build with shallow/tilted trig wave editing and updated sample notebook"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -13,8 +13,8 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 9597955,
-      "sha256": "0ab8dfea37c44c37626bb8e3fb89fcc698ef4a3fa3a7e3096d11622b52640956",
+      "sizeBytes": 10196116,
+      "sha256": "4ec071eddd2a180b949f7818dea2960fcab4d110b6134c4602287b96e8a4a750",
       "available": true
     },
     "windows_x64": {
