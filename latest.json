@@ -1,12 +1,14 @@
 {
-  "version": "0.2.0",
-  "tag": "v0.2.0",
-  "publishedAt": "2026-12-10T09:19:49Z",
+  "version": "0.2.1",
+  "tag": "v0.2.1",
+  "publishedAt": "2026-12-10T14:12:00Z",
   "notes": [
-    "Dedicated Chromebook (ChromeOS) native .deb package with Sommelier HiDPI & Files MIME support",
-    "Trig wave shapes (+sin, -sin, +cos, -cos) with shallow & tilted handle editing across all platforms",
-    "Major Windows update: opaque Light/Dark settings & menus, centered page jump box, working squiggle-to-erase, pixel-tight WYSIWYG text boxes, Shapes, Ruler, Laser, Layers, Sidebar, and Find (Ctrl+F)",
-    "3-tier Sync architecture (100% free & open-source local app + optional Kallio Sync & Kallio Cloud tiers) and live /pricing page"
+    "Fixed Windows text tool crash when typing more than one character",
+    "Fixed Dark Mode white strip at the top of the Windows title bar & toolbar",
+    "Major upgrade to hold-to-shape trig wave recognition (+sin, -sin, +cos, -cos) \u2014 ~96% human-drawn hit rate, 0% false positives",
+    "Windows Ruler now matches Apple with mm/cm ticks, numbered cm labels, 15-degree snapping, and live drawn cm length readout",
+    "Windows Pages sidebar thumbnails now composite the underlying PDF page beneath annotations",
+    "Windows Ctrl+F now supports offline on-device handwriting keyword search via Windows OCR"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -21,8 +23,8 @@
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68095170,
-      "sha256": "4ac97f2935414d99f02b574bd61997e0c7724cdbacaf41431f4bd95f5a6bf900",
+      "sizeBytes": 68114780,
+      "sha256": "90ad88d53c5e0a819582d0b51b1539bf5deb84e59be5cfb30d557a1f34a89efd",
       "available": true
     },
     "windows_arm64": {
