@@ -1,11 +1,12 @@
 {
-  "version": "0.1.0",
-  "tag": "v0.1.0",
-  "publishedAt": "2026-12-09T14:51:43.528Z",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "publishedAt": "2026-12-10T09:19:49Z",
   "notes": [
-    "Native macOS, Windows, Linux, and Chromebook (.deb) installers plus live web app",
-    "iCloud Drive default sync on Apple, optional Google Drive (drive.file-only) sync, and trig wave shapes (+sin, -sin, +cos, -cos)",
-    "Refreshed macOS build with shallow/tilted trig wave editing and updated sample notebook"
+    "Dedicated Chromebook (ChromeOS) native .deb package with Sommelier HiDPI & Files MIME support",
+    "Trig wave shapes (+sin, -sin, +cos, -cos) with shallow & tilted handle editing across all platforms",
+    "Major Windows update: opaque Light/Dark settings & menus, centered page jump box, working squiggle-to-erase, pixel-tight WYSIWYG text boxes, Shapes, Ruler, Laser, Layers, Sidebar, and Find (Ctrl+F)",
+    "3-tier Sync architecture (100% free & open-source local app + optional Kallio Sync & Kallio Cloud tiers) and live /pricing page"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -13,15 +14,15 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 10196116,
-      "sha256": "4ec071eddd2a180b949f7818dea2960fcab4d110b6134c4602287b96e8a4a750",
+      "sizeBytes": 10289138,
+      "sha256": "837159845425380d4bf1047c3d7b917d4a169b3416f4ccffafc7177549f735de",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 67952989,
-      "sha256": "a2b8f72a82ad074feaa85806b61d7236e6c061ecfe6fc6d3a1536e18375eb231",
+      "sizeBytes": 68095170,
+      "sha256": "4ac97f2935414d99f02b574bd61997e0c7724cdbacaf41431f4bd95f5a6bf900",
       "available": true
     },
     "windows_arm64": {
@@ -41,16 +42,30 @@
     "linux_deb": {
       "filename": "Kallio-Notes-Linux-x86_64.deb",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.deb",
-      "sizeBytes": 13809838,
-      "sha256": "a28125820ee4e88431a3149838af99efaf2d1df1b639f0a36473b4cec858a64a",
+      "sizeBytes": 14199262,
+      "sha256": "c90a7948b244371ea326c7ffff900a752bbf1eacbee4fe94fcb58e775f13e3ef",
       "available": true
     },
     "linux_appimage": {
       "filename": "Kallio-Notes-Linux-x86_64.AppImage",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.AppImage",
-      "sizeBytes": 18541048,
-      "sha256": "6ab86c2374c1b61f812bd49c0802f86c746bc43b9e44454141a19e53ab6a6639",
+      "sizeBytes": 19069432,
+      "sha256": "43b9b9313205bd90779458dce7842faa30b670c6dceb6cee18ffb6670b61870a",
       "available": true
+    },
+    "chromeos_deb": {
+      "filename": "Kallio-Notes-ChromeOS-x86_64.deb",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-ChromeOS-x86_64.deb",
+      "sizeBytes": 14200728,
+      "sha256": "017933fcfc5d10f6573147256768c82fa97c37c0ca5983138226325725175cf2",
+      "available": true
+    },
+    "chromeos_apk": {
+      "filename": "Kallio-Notes-ChromeOS.apk",
+      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-ChromeOS.apk",
+      "sizeBytes": 0,
+      "sha256": null,
+      "available": false
     }
   }
 }
