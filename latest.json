@@ -1,14 +1,17 @@
 {
-  "version": "0.2.1",
-  "tag": "v0.2.1",
-  "publishedAt": "2026-12-10T14:12:00Z",
+  "version": "0.2.2",
+  "tag": "v0.2.2",
+  "publishedAt": "2026-12-10T19:57:41.400Z",
   "notes": [
-    "Fixed Windows text tool crash when typing more than one character",
-    "Fixed Dark Mode white strip at the top of the Windows title bar & toolbar",
-    "Major upgrade to hold-to-shape trig wave recognition (+sin, -sin, +cos, -cos) \u2014 ~96% human-drawn hit rate, 0% false positives",
-    "Windows Ruler now matches Apple with mm/cm ticks, numbered cm labels, 15-degree snapping, and live drawn cm length readout",
-    "Windows Pages sidebar thumbnails now composite the underlying PDF page beneath annotations",
-    "Windows Ctrl+F now supports offline on-device handwriting keyword search via Windows OCR"
+    "Windows handwriting search now reads your real handwriting (cursive and messy print) with Windows' own ink recogniser, on plain, ruled, grid, dotted and dark paper and on PDF pages, and Find jumps straight to the word",
+    "Find shows \"Indexing handwriting…\" while it reads new ink, so a fresh page never looks like \"no matches\"",
+    "New text box on Windows, Mac, iPad, Android and the web app: no more shaking while you type, tap to type straight away, drag to set the width, move it by the top handle, resize with the round side handle, and a small format bar for font, size and colour",
+    "Windows text box supports Chinese/Japanese/Korean input, a right-click menu, and its own undo while you type",
+    "Standard keyboard shortcuts on Windows, Mac, iPad, Android and the web app: Ctrl/Cmd+D inserts a new page after the current one, Ctrl/Cmd+Shift+D duplicates it, Ctrl/Cmd+B bookmarks it, P/H/E/S/T/A/L pick tools, R toggles the ruler, and ? shows them all",
+    "Settings > Sync & Storage: owners and testers can enter an access code to unlock Sync + Cloud, and switch back to Free for testing",
+    "Google Drive sign-in is built into the Windows and Mac apps",
+    "Windows: if you installed v0.2.1 \"for all users\", pick \"Install for all users\" when the installer asks, so it updates in place (Windows asks for permission once)",
+    "Linux and ChromeOS packages are unchanged from v0.2.1 in this release; their keyboard-shortcut and text-box updates follow in the next one"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -16,15 +19,15 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 10289138,
-      "sha256": "837159845425380d4bf1047c3d7b917d4a169b3416f4ccffafc7177549f735de",
+      "sizeBytes": 10486189,
+      "sha256": "e8c105f20b9b385ee615e8c59f51c6cdda58a9a9c1df2149fa13aed0e537d301",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68114780,
-      "sha256": "90ad88d53c5e0a819582d0b51b1539bf5deb84e59be5cfb30d557a1f34a89efd",
+      "sizeBytes": 68189078,
+      "sha256": "a02d0fbb4dbbe1bf7ee6e9bb74ecb39915396d9b3d4651f1ebeea43699a5f1cc",
       "available": true
     },
     "windows_arm64": {
@@ -61,13 +64,6 @@
       "sizeBytes": 14200728,
       "sha256": "017933fcfc5d10f6573147256768c82fa97c37c0ca5983138226325725175cf2",
       "available": true
-    },
-    "chromeos_apk": {
-      "filename": "Kallio-Notes-ChromeOS.apk",
-      "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-ChromeOS.apk",
-      "sizeBytes": 0,
-      "sha256": null,
-      "available": false
     }
   }
 }
