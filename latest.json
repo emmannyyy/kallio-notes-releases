@@ -1,17 +1,12 @@
 {
-  "version": "0.2.3",
-  "tag": "v0.2.3",
-  "publishedAt": "2026-12-11T09:35:46Z",
+  "version": "0.2.4",
+  "tag": "v0.2.4",
+  "publishedAt": "2026-12-11T12:00:08Z",
   "notes": [
-    "Live lasso path is now clearly visible mid-drag (halo, 2 px dashed accent stroke and subtle fill) across Windows, Mac, iPad, Android and Web",
-    "Highlighter readability upgrade: Multiply compositing keeps black PDF and pen text crisp black both while drawing (mid-drag) and after commit",
-    "Highlighter modes: choose Freehand, Straight Line (with \u00b18\u00b0 H/V snap), or Box / Rectangle highlight (saved as standard .xopp strokes)",
-    "Clearer Laser pointer icon (unified wand-with-glowing-dot glyph across all platforms)",
-    "Obvious Save UI and real .xopp save-back: live Saved / Unsaved / Saving / Retry pill, Save As (.kallio or .xopp), and atomic write-back when editing an opened .xopp file",
-    "Text tool now supports both quick click (default box) and drag-to-size (live dashed outline setting exact box width)",
-    "Multi-notebook Tabs on Windows, Mac, iPad, Android and Web (Ctrl/Cmd+T, W, 1\u20139, Ctrl+Tab, preserving per-tab state)",
-    "Resizable on-screen Ruler: drag either end grip to lengthen or shorten (120\u20131200 pt) with opposite end anchored and angled resize cursors",
-    "Windows 10 stability fixes: eliminated two native Windows.UI.Input.Inking.dll handwriting crashes (flat-stroke guard + safe shutdown) and refreshed library covers after save",
+    "Rotate pages 90° clockwise or counter-clockwise from the Page menu and the Pages sidebar: the PDF backdrop and all your ink, text, images and LaTeX turn together, saved in .kallio and .xopp (Windows, Mac, iPad, Android and Web)",
+    "Privacy-safe crash reports: if Kallio Notes closes unexpectedly, the next launch offers to send an anonymous report (view the exact details first, add an optional note, or dismiss). Settings → Diagnostics can send logs any time. No notebook content, file names or personal data are included",
+    "One-click Update & Relaunch on Windows and Mac: downloads in-app with progress, verifies the SHA-256 checksum, installs silently and relaunches",
+    "Web app shows an \"Update available — Reload\" toast when a new version is ready",
     "Linux and ChromeOS packages remain unchanged from v0.2.1 in this release"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
@@ -20,15 +15,15 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 10649973,
-      "sha256": "e10041194882c22ca3dc7dd2ecf55905e6bec1b4822ac4af8ab9c106bc030095",
+      "sizeBytes": 10893866,
+      "sha256": "ffcc18c59fc21b23f0d248146e436a9a53b8f634c7d5c2981e46ff450df0be03",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68209705,
-      "sha256": "ddade33a3f878afb7314e3dd90a818e76044a1aca1dcaa3b64570a8851eafa7e",
+      "sizeBytes": 68248114,
+      "sha256": "2fff2d07653ae459ba18e9bec2c15eb46a70e9e01df365ab838ac013b13d11c0",
       "available": true
     },
     "windows_arm64": {
