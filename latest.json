@@ -1,17 +1,18 @@
 {
-  "version": "0.2.2",
-  "tag": "v0.2.2",
-  "publishedAt": "2026-12-10T19:57:41.400Z",
+  "version": "0.2.3",
+  "tag": "v0.2.3",
+  "publishedAt": "2026-12-11T09:35:46Z",
   "notes": [
-    "Windows handwriting search now reads your real handwriting (cursive and messy print) with Windows' own ink recogniser, on plain, ruled, grid, dotted and dark paper and on PDF pages, and Find jumps straight to the word",
-    "Find shows \"Indexing handwriting…\" while it reads new ink, so a fresh page never looks like \"no matches\"",
-    "New text box on Windows, Mac, iPad, Android and the web app: no more shaking while you type, tap to type straight away, drag to set the width, move it by the top handle, resize with the round side handle, and a small format bar for font, size and colour",
-    "Windows text box supports Chinese/Japanese/Korean input, a right-click menu, and its own undo while you type",
-    "Standard keyboard shortcuts on Windows, Mac, iPad, Android and the web app: Ctrl/Cmd+D inserts a new page after the current one, Ctrl/Cmd+Shift+D duplicates it, Ctrl/Cmd+B bookmarks it, P/H/E/S/T/A/L pick tools, R toggles the ruler, and ? shows them all",
-    "Settings > Sync & Storage: owners and testers can enter an access code to unlock Sync + Cloud, and switch back to Free for testing",
-    "Google Drive sign-in is built into the Windows and Mac apps",
-    "Windows: if you installed v0.2.1 \"for all users\", pick \"Install for all users\" when the installer asks, so it updates in place (Windows asks for permission once)",
-    "Linux and ChromeOS packages are unchanged from v0.2.1 in this release; their keyboard-shortcut and text-box updates follow in the next one"
+    "Live lasso path is now clearly visible mid-drag (halo, 2 px dashed accent stroke and subtle fill) across Windows, Mac, iPad, Android and Web",
+    "Highlighter readability upgrade: Multiply compositing keeps black PDF and pen text crisp black both while drawing (mid-drag) and after commit",
+    "Highlighter modes: choose Freehand, Straight Line (with \u00b18\u00b0 H/V snap), or Box / Rectangle highlight (saved as standard .xopp strokes)",
+    "Clearer Laser pointer icon (unified wand-with-glowing-dot glyph across all platforms)",
+    "Obvious Save UI and real .xopp save-back: live Saved / Unsaved / Saving / Retry pill, Save As (.kallio or .xopp), and atomic write-back when editing an opened .xopp file",
+    "Text tool now supports both quick click (default box) and drag-to-size (live dashed outline setting exact box width)",
+    "Multi-notebook Tabs on Windows, Mac, iPad, Android and Web (Ctrl/Cmd+T, W, 1\u20139, Ctrl+Tab, preserving per-tab state)",
+    "Resizable on-screen Ruler: drag either end grip to lengthen or shorten (120\u20131200 pt) with opposite end anchored and angled resize cursors",
+    "Windows 10 stability fixes: eliminated two native Windows.UI.Input.Inking.dll handwriting crashes (flat-stroke guard + safe shutdown) and refreshed library covers after save",
+    "Linux and ChromeOS packages remain unchanged from v0.2.1 in this release"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -19,15 +20,15 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 10486189,
-      "sha256": "e8c105f20b9b385ee615e8c59f51c6cdda58a9a9c1df2149fa13aed0e537d301",
+      "sizeBytes": 10649973,
+      "sha256": "e10041194882c22ca3dc7dd2ecf55905e6bec1b4822ac4af8ab9c106bc030095",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68189078,
-      "sha256": "a02d0fbb4dbbe1bf7ee6e9bb74ecb39915396d9b3d4651f1ebeea43699a5f1cc",
+      "sizeBytes": 68209705,
+      "sha256": "ddade33a3f878afb7314e3dd90a818e76044a1aca1dcaa3b64570a8851eafa7e",
       "available": true
     },
     "windows_arm64": {
