@@ -1,13 +1,15 @@
 {
-  "version": "0.2.4",
-  "tag": "v0.2.4",
-  "publishedAt": "2026-12-11T12:00:08Z",
+  "version": "0.2.5",
+  "tag": "v0.2.5",
+  "publishedAt": "2026-12-12T16:13:36.319Z",
   "notes": [
-    "Rotate pages 90° clockwise or counter-clockwise from the Page menu and the Pages sidebar: the PDF backdrop and all your ink, text, images and LaTeX turn together, saved in .kallio and .xopp (Windows, Mac, iPad, Android and Web)",
-    "Privacy-safe crash reports: if Kallio Notes closes unexpectedly, the next launch offers to send an anonymous report (view the exact details first, add an optional note, or dismiss). Settings → Diagnostics can send logs any time. No notebook content, file names or personal data are included",
-    "One-click Update & Relaunch on Windows and Mac: downloads in-app with progress, verifies the SHA-256 checksum, installs silently and relaunches",
-    "Web app shows an \"Update available — Reload\" toast when a new version is ready",
-    "Linux and ChromeOS packages remain unchanged from v0.2.1 in this release"
+    "Tape study tool: draw opaque tape over answers, tap to peek/reveal, or Reveal/Hide All on a page",
+    "Handwriting to Typed Text: lasso handwriting and convert directly into an editable text box (Apple Vision & Windows Ink)",
+    "Library-wide search: search text and handwriting across every notebook and jump straight to the matching page",
+    "Sticky Notes & Text Formatting v2: Bold, Italic, and pastel sticky-note card presets",
+    "Unified 11 Paper Styles & Template Gallery (Cornell, Planner, Music Staves, Isometric, Exam, Dotted, Graph, Lined, Ruled, Plain)",
+    "Image Rotate 90° & Crop, Circle-to-Lasso, Clickable PDF links & Read mode, and zero dead controls across platforms",
+    "Major performance & UX pass: spatial culling & pooled PDF tile buffers in Core, pooled wet-ink surfaces on Apple/Windows, lazy PDF.js and 86% smaller SW precache on Web, and Quick Start library cards"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -15,15 +17,15 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 10893866,
-      "sha256": "ffcc18c59fc21b23f0d248146e436a9a53b8f634c7d5c2981e46ff450df0be03",
+      "sizeBytes": 11464514,
+      "sha256": "a4b3fb832bfd3714bab2df747793ff631a7fad74317a5214b60c4eb3e87e3659",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68248114,
-      "sha256": "2fff2d07653ae459ba18e9bec2c15eb46a70e9e01df365ab838ac013b13d11c0",
+      "sizeBytes": 68369162,
+      "sha256": "e4a3d9dc8557ee777b9f513ead61637209337851dbbade4202c5108fb3ac4ec2",
       "available": true
     },
     "windows_arm64": {
