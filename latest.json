@@ -1,15 +1,13 @@
 {
-  "version": "0.2.5",
-  "tag": "v0.2.5",
-  "publishedAt": "2026-12-13T02:37:43.000Z",
+  "version": "0.2.6",
+  "tag": "v0.2.6",
+  "publishedAt": "2026-12-13T08:14:02.577Z",
   "notes": [
-    "Tape study tool: draw opaque tape over answers, tap to peek/reveal, or Reveal/Hide All on a page",
-    "Handwriting to Typed Text: lasso handwriting and convert directly into an editable text box (Apple Vision & Windows Ink)",
-    "Library-wide search: search text and handwriting across every notebook and jump straight to the matching page",
-    "Sticky Notes & Text Formatting v2: Bold, Italic, and pastel sticky-note card presets",
-    "Unified 11 Paper Styles & Template Gallery (Cornell, Planner, Music Staves, Isometric, Exam, Dotted, Graph, Lined, Ruled, Plain)",
-    "Image Rotate 90\u00b0 & Crop, Circle-to-Lasso, Clickable PDF links & Read mode, and zero dead controls across all 7 platforms",
-    "Major performance & UX pass: spatial culling & pooled PDF tile buffers in Core, pooled wet-ink surfaces on Apple/Windows, lazy PDF.js and 86% smaller SW precache on Web, and Quick Start library cards"
+    "Easy document & tab renaming: rename notebooks directly from the tab bar, File menu, or F2 across all platforms (no more stuck \"Untitled\" tabs)",
+    "Tape shapes: Freehand, straight Line, and Rectangle Box tape modes matching the Highlighter, with tap-to-peek and Reveal/Hide All",
+    "Two-Page (\"Book\") spread view: view two pages side by side with an optional Cover Page toggle in both writing and read modes",
+    "Windows polish: unified 48 px titlebar + tab strip (no extra top gap) and eliminated phantom Ctrl+O tooltips over tabs",
+    "Verified Google Drive sync branding (Google OAuth approved) and Google Play Android release hardening"
   ],
   "webUrl": "https://app.kallio.studyszn.com",
   "siteUrl": "https://kallio.studyszn.com",
@@ -17,50 +15,50 @@
     "macos": {
       "filename": "Kallio-Notes-macOS.dmg",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-macOS.dmg",
-      "sizeBytes": 11464514,
-      "sha256": "a4b3fb832bfd3714bab2df747793ff631a7fad74317a5214b60c4eb3e87e3659",
+      "sizeBytes": 11539074,
+      "sha256": "6b4059c47e3e04572b0c25cdfd0fdc3ab7a3a4c07baf9cc50e83af5c845e6b38",
       "available": true
     },
     "windows_x64": {
       "filename": "Kallio-Notes-Setup-x64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-x64.exe",
-      "sizeBytes": 68369162,
-      "sha256": "e4a3d9dc8557ee777b9f513ead61637209337851dbbade4202c5108fb3ac4ec2",
+      "sizeBytes": 68374388,
+      "sha256": "1d60c929a3d0e93651a5ea1bc58590ee19ccb01c19e6fe66e91609fa1ed74dcb",
       "available": true
     },
     "windows_arm64": {
       "filename": "Kallio-Notes-Setup-arm64.exe",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Setup-arm64.exe",
-      "sizeBytes": 65895354,
-      "sha256": "90a897d092b3ee58203233803478cf420c96a7ad9051749ca5cf638980b97ec5",
+      "sizeBytes": 65881257,
+      "sha256": "42c4bded1287eda820a7b9503ffe315b427577402b00121babb5c46dfcb48116",
       "available": true
     },
     "android": {
       "filename": "Kallio-Notes-Android.apk",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Android.apk",
-      "sizeBytes": 28915855,
-      "sha256": "68948b0eb77359f8b09f1dcd6b18a90e1c774e7a5878331398ba9eab113af22c",
+      "sizeBytes": 28931159,
+      "sha256": "e6d679b7044b0fe4ed4297171bf8f66f9219ecae16f73642285f2d0971002c9e",
       "available": true
     },
     "linux_deb": {
       "filename": "Kallio-Notes-Linux-x86_64.deb",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.deb",
-      "sizeBytes": 14491844,
-      "sha256": "0cc43dd2c262ff229cad6209a7e38e43a0c3bdea7eb26b743d3496ae4d82dad7",
+      "sizeBytes": 14606316,
+      "sha256": "28ef9b884c093562b28b5489690549646f41baa2f0a05c0aa13f408789c3dce5",
       "available": true
     },
     "linux_appimage": {
       "filename": "Kallio-Notes-Linux-x86_64.AppImage",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-Linux-x86_64.AppImage",
-      "sizeBytes": 19458552,
-      "sha256": "e67a6c3b35533b9c9a14901ff9a10be5d9cb82402f1444bbedd5f93c152c43cc",
+      "sizeBytes": 19606008,
+      "sha256": "e579321be344a67cb5ba970d212e347d947939c9fa0a450dd2444fb24b291f3d",
       "available": true
     },
     "chromeos_deb": {
       "filename": "Kallio-Notes-ChromeOS-x86_64.deb",
       "url": "https://github.com/emmannyyy/kallio-notes-releases/releases/latest/download/Kallio-Notes-ChromeOS-x86_64.deb",
-      "sizeBytes": 14492600,
-      "sha256": "61f6339f82a61bb3314aa8f3ae8c31d90fb6569ce9e21cc718f1b884cd1a7260",
+      "sizeBytes": 14607872,
+      "sha256": "af1432742e415227a434c8f847fc81d726578eb969816352c284a9c062dc3a5a",
       "available": true
     }
   }
